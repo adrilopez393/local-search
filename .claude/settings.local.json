@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker compose:*)",
+      "Bash(cmd.exe /c \"docker compose version\")",
+      "Bash(cmd.exe /c \"where docker\")",
+      "Bash(powershell.exe -Command \"winget install -e --id PostgreSQL.PostgreSQL.17 --accept-package-agreements --accept-source-agreements\")",
+      "Bash(powershell.exe -Command \":*)",
+      "Bash(py -m streamlit run:*)"
+    ]
+  }
+}
